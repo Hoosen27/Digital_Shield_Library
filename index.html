@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1120">
+  <title>Digital Shield Library — Anti-Cyberbullying &amp; Digital Safety</title>
+  <link rel="stylesheet" href="workspace.css">
+  <script src="chat-config.js"></script>
+  <script src="chat.js" defer></script>
+</head>
+<body>
+  <header class="shell topbar">
+    <a class="brand" href="index.html" aria-label="Digital Shield Library home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5c3.3-1.2 6.3-.8 9 1.2v13c-2.7-2-5.7-2.4-9-1.2z"/><path d="M21 5.5c-3.3-1.2-6.3-.8-9 1.2v13c2.7-2 5.7-2.4 9-1.2z"/><path d="M16 9h2m-2 3h2"/></svg></span>
+      Digital Shield Library
+    </a>
+    <nav class="nav" aria-label="Main navigation"><a href="#collections">Collections</a></nav>
+  </header>
+  <main>
+    <div class="shell digital-banner"><strong>Digital Shield Portal:</strong> Promoting cyberbullying awareness, online safety, and peer support across our library.</div>
+    <section class="shell hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="eyebrow">Cyberbullying awareness &amp; digital safety hub</p>
+        <h1 id="hero-title">Stand Together Against Cyberbullying</h1>
+        <p class="hero-copy">Explore books, research, digital citizenship guides, and support strategies to recognize, prevent, and respond safely to online harassment.</p>
+        <a class="button-link" href="#collections">Browse library collections</a>
+      </div>
+    </section>
+    <section class="shell section" id="collections" aria-labelledby="collections-title">
+      <div class="section-heading">
+        <p class="section-label">Library collections</p>
+        <h2 id="collections-title">Your library, organized</h2>
+      </div>
+      <nav class="collection-grid" aria-label="Library collection workspaces">
+        <a class="collection-card" href="library-automation.html"><h3>Library automation system</h3><p>OPAC catalog and patron services.</p><span>OPAC catalog and patron services →</span></a>
+        <a class="collection-card" href="institutional-repository.html"><h3>Institutional repository</h3><p>Institutional research and scholarly works.</p><span>Research and scholarly works →</span></a>
+        <a class="collection-card" href="open-access.html"><h3>Open sources materials</h3><p>Open e-books, e-magazines, and e-journals.</p><span>Digital reading materials →</span></a>
+      </nav>
+    </section>
+  </main>
+  <footer class="shell"><span>Digital Shield Library · Anti-Cyberbullying &amp; Digital Safety Initiative</span></footer>
+  <section class="library-chat" aria-label="AI library assistant">
+    <div class="chat-panel" id="chat-panel" aria-labelledby="chat-title" hidden>
+      <header class="chat-header">
+        <div>
+          <h2 id="chat-title">Ask the library assistant</h2>
+          <p>Questions about books, research, online safety, or anything else.</p>
+        </div>
+        <button class="chat-close" type="button" aria-label="Close chat" data-chat-close>&times;</button>
+      </header>
+      <div class="chat-messages" id="chat-messages" role="log" aria-live="polite" aria-relevant="additions"></div>
+      <form class="chat-form" id="chat-form">
+        <label class="visually-hidden" for="chat-input">Your question</label>
+        <textarea id="chat-input" name="message" rows="1" maxlength="4000" placeholder="Ask a question..." required></textarea>
+        <button class="chat-send" type="submit" aria-label="Send question">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 21 3l-6.5 18-3.2-7.3L3 11.5Zm8.3 2.2L21 3"/></svg>
+        </button>
+      </form>
+      <p class="chat-note">AI answers can be wrong. Please verify important information.</p>
+    </div>
+    <button class="chat-launcher" type="button" aria-label="Open AI library assistant" aria-expanded="false" aria-controls="chat-panel" data-chat-open>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1.1 5.8-.7 8 1.1v12c-2.2-1.8-5-2.2-8-1.1z"/><path d="M20 5.5c-3-1.1-5.8-.7-8 1.1v12c2.2-1.8 5-2.2 8-1.1z"/><path d="M16 9h2m-2 3h2"/></svg>
+      <span>Ask AI</span>
+    </button>
+  </section>
+</body>
+</html>

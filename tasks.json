@@ -1,0 +1,32 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Serve Digital Shield site",
+            "type": "process",
+            "command": "wsl.exe",
+            "args": [
+                "-e",
+                "sh",
+                "-lc",
+                "if curl -fsS http://127.0.0.1:8082/admin.html >/dev/null 2>&1; then echo 'Digital Shield server already running on port 8082'; else exec python3 -m http.server 8082 --bind 0.0.0.0 --directory /tmp; fi"
+            ],
+            "isBackground": true,
+            "problemMatcher": {
+                "pattern": {
+                    "regexp": "^(.*)$",
+                    "message": 1
+                },
+                "background": {
+                    "activeOnStart": true,
+                    "endsPattern": "^(Serving HTTP on .* port 8082|Digital Shield server already running on port 8082)$"
+                }
+            },
+            "presentation": {
+                "reveal": "silent",
+                "panel": "dedicated",
+                "clear": false
+            }
+        }
+    ]
+}

@@ -1,0 +1,15 @@
+name = "digital-shield-chat"
+main = "src/index.js"
+compatibility_date = "2026-12-28"
+
+[vars]
+ALLOWED_ORIGINS = "https://hoosen27.github.io"
+OPENAI_MODEL = "gpt-4o-mini"
+
+[[ratelimits]]
+name = "CHAT_RATE_LIMITER"
+namespace_id = "20261228"
+
+  [ratelimits.simple]
+  limit = 10
+  period = 60
